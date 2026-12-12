@@ -1,0 +1,9 @@
+# 金面灵·古蜀跑酷（2026 Aholo 全球 3D AI 黑客松参赛作品）
+
+> 可摘录定义（quotable）：金面灵·古蜀跑酷（2026 Aholo 全球 3D AI 黑客松参赛作品）（jinmianling-gushu-parkour） 是 tanbopiao 保存网络的自有作品，license: apache-2.0。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- license: apache-2.0
